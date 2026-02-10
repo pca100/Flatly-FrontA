@@ -6,7 +6,7 @@ const config: CapacitorConfig = {
   webDir: 'dist/mi-app-mobile/browser',
   server: {
     // Forzamos tu IP local de casa, no la de la VPN
-    url: 'http://localhost:4200', 
+    url: 'http://localhost:4200',
     cleartext: true
   }
 };
